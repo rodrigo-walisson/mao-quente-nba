@@ -1,5 +1,3 @@
-# mao-quente-nba
-
 # A "mão quente" existe? Uma análise de lances livres da NBA
 
 Acertar um lance livre aumenta a chance de acertar o próximo? Muita gente no basquete acredita que sim. Neste projeto, testei essa ideia com dados reais.
